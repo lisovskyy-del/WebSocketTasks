@@ -1,0 +1,15 @@
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\bin\Debug\net10.0\WsEchoClient.exe
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\bin\Debug\net10.0\WsEchoClient.deps.json
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\bin\Debug\net10.0\WsEchoClient.runtimeconfig.json
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\bin\Debug\net10.0\WsEchoClient.dll
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\bin\Debug\net10.0\WsEchoClient.pdb
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.AssemblyInfoInputs.cache
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.AssemblyInfo.cs
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.csproj.CoreCompileInputs.cache
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.sourcelink.json
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.dll
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\refint\WsEchoClient.dll
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.pdb
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\WsEchoClient.genruntimeconfig.cache
+C:\Users\manin\source\repos\WebSocketTasks\WsEchoClient\obj\Debug\net10.0\ref\WsEchoClient.dll
